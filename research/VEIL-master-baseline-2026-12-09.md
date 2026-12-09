@@ -1,0 +1,13 @@
+# VEIL strategic baseline — 2026-12-09
+Founder approval: freeze overall strategic scope; prioritize execution over additional standalone concepts. Proposed institution, not an established campus or funded operation.
+
+## Core pillars
+Controlled laboratory and field research; SIGNAL local-first research assistant; DRL-001 searchable historical evidence archive; independent evidence review; education and community; prospective academic collaboration; preservation and prospective research campus. Confidential property negotiations and proprietary implementation are excluded from this public record.
+
+## Execution order
+Reliable SIGNAL prototype; ORB-001 controlled pilot and publication; DRL-001 prototype; academic collaboration; evidence review and public education; long-term campus feasibility and funding; continuous archival preservation. Existing research portfolio remains intact. New ideas go to backlog unless they support an existing experiment or safety requirement. No implication of external funding or commitments.
+
+## Making the Invisible Visible — controlled airborne media extension
+Proposed subtest of BDA-001 and spatial correlation research, not a new standalone program. Candidate media: enclosed distilled-water mist first; manufacturer-approved water-based theatrical fog only after safety review. No combustion smoke, deliberately dispersed dust, or dry ice in enclosed occupied spaces. Avoid human/pet exposure; use remotely monitored, non-pressurized test enclosure, appropriate ventilation, electrical separation, humidity control and equipment safety. Never disable fire detection. No claim that spirits attract smoke; test whether a tracer reveals measurable flow, obstruction or displacement. Tracers may alter airflow and sensor readings; establish blank runs and media-only baselines. Test known obstructions, fan airflow, thermal convection, no-flow controls; fixed dual cameras and diffuse LED side illumination; synchronize temperature, airflow, humidity, optical and optional LiDAR readings. Fog can generate optical artifacts and LiDAR backscatter; run clear-air comparison. Randomize trials and blind review; preserve originals and negative results. Evaluate optical flow, displacement, persistence and repeatability. No inference of agency from shape alone. Prototype and tests pending.
+
+References: NASA flow visualization https://www.grc.nasa.gov/www/k-12/airplane/tunvis.html ; Ontario fog safety https://www.ontario.ca/document/safety-guidelines-live-performance-industry/fog-and-haze-effects ; respiratory health study https://pubmed.ncbi.nlm.nih.gov/15828073/ .
